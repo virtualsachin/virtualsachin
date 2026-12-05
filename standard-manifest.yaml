@@ -1,0 +1,8 @@
+schema_version: "1.0"
+product: "virtualsachin"
+tier: "meta"
+purpose: "GitHub profile README and automated public engineering showcase"
+archetype: "meta-profile"
+
+license:
+  spdx: "LicenseRef-Proprietary-Private"
